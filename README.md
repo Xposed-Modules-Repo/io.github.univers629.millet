@@ -123,3 +123,13 @@ https://github.com/univers629/XMillet/issues
 
 The module modifies system freezing and power-saving behavior; confirm the device and system version meet the requirements before use. Any anomaly caused by using this module is borne by the user.
 
+## 项目动态
+
+<p align="center">
+  <a href="https://www.star-history.com/#univers629/XMillet&amp;Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=univers629/XMillet&amp;type=Date&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=univers629/XMillet&amp;type=Date" width="760" alt="XMillet GitHub 星标增长趋势">
+    </picture>
+  </a>
+</p>
